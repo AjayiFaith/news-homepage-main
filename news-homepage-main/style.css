@@ -20,14 +20,33 @@ body {
 nav {
   display: flex;
   justify-content: space-between;
-  padding: 1rem 0;
+  padding: 1.5rem 0;
 }
 nav img {
   width: 60%;
 }
-ul {
+nav ul {
   display: none;
   list-style-type: none;
+}
+.pop-up{
+  position: absolute;
+  height: 110rem;
+  right: 0;
+  padding: 3.8rem 10.5rem 1.5rem 1.5rem;
+  background-color: var(--Off-white);
+}
+.pop-up ul {
+  list-style-type: none;
+  float: right;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.7rem;
+  font-weight: 400;
+}
+.pop-up li {
+  text-decoration: none;
+  color: var(--Very_dark_blue);
 }
 section {
   display: flex;
