@@ -10,8 +10,6 @@ icon.addEventListener("click",()=> {
   }else{
     icon.src = "assets/images/icon-menu-close.svg"
     menu.style.display = "flex"
-    section.style.opacity = "0.2"
-    section.style.backgroundColor = "rgba(0, 0, 0, 0.5)"
   }
   condition=!condition
 })
