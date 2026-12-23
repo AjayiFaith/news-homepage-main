@@ -163,6 +163,9 @@ span {
   .icon, #mobile-image, .mobile-btn {
     display: none;
   }
+  .content-text h3:hover, nav li:hover {
+    color: var(--Soft_red);
+  }
   #desktop-image {
     display: inline;
   }
@@ -191,8 +194,8 @@ span {
   .menu {
     grid-area: mid;
   }
-  .menu > div {
-    padding: 1rem 0;
+  .menu h2:hover {
+    color: var(--Soft_orange);
   }
   .menu div:last-child {
   padding-bottom: 0;
@@ -238,6 +241,7 @@ span {
   .content p {
     font-size: 0.8rem;
     line-height: 1.3rem;
+    width: 67%;
   }
   .content-text {
   row-gap: 0.5rem;
